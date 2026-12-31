@@ -1,0 +1,18 @@
+{
+	admin off
+	auto_https off
+}
+
+# Railway 가 PORT 를 정해 줍니다
+:{$PORT:8080} {
+	root * {$SITE_ROOT:/srv}
+	encode gzip
+	header X-Content-Type-Options nosniff
+	header /img/* Cache-Control "public, max-age=86400"
+
+	# 임시 주소(railway.app)는 검색에서 제외
+	@temp host *.up.railway.app
+	header @temp X-Robots-Tag "noindex, nofollow"
+
+	file_server
+}

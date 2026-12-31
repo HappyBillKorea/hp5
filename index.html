@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="세관에서 30년 근무한 고영신 관세사의 군산관세사무소입니다. 새만금·군산 종합보세구역 신고 컨설팅, 수출입통관, 해상 특송 신고, FTA 상담을 맡아 드립니다.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<title>군산관세사무소 | 새만금·군산 종합보세구역 통관, 관세사 고영신</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root { --ink:#141a22; --sub:#5a6573; --line:#e4e8ee; --bg:#f6f7f9; --accent:#1f3c8c; --accent-dark:#162a62; --soft:#edeff6; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { font-family:Pretendard, -apple-system, "Apple SD Gothic Neo", sans-serif; color:var(--ink); background:#fff; line-height:1.7; word-break:keep-all; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; text-decoration:none; }
+  img { display:block; max-width:100%; height:auto; }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+
+  header { position:sticky; top:0; background:rgba(255,255,255,.94); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); z-index:20; }
+  header .wrap { display:flex; align-items:center; justify-content:space-between; height:68px; gap:16px; }
+  .logo img { height:44px; width:auto; border-radius:8px; }
+  .hero figure img.graphic { aspect-ratio:auto; object-fit:contain; background:#fff; border:1px solid var(--line); }
+  .contact .brand { height:52px; width:auto; border-radius:10px; margin-bottom:22px; }
+  .logo { font-weight:800; font-size:20px; letter-spacing:-.03em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  nav { display:flex; align-items:center; gap:26px; font-size:15px; color:var(--sub); white-space:nowrap; }
+  nav a:hover { color:var(--ink); }
+  nav .cta { background:var(--accent); color:#fff; padding:9px 18px; border-radius:99px; font-weight:600; }
+
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:15px 26px; border-radius:12px; font-weight:700; font-size:16px; }
+  .btn.primary { background:var(--accent); color:#fff; }
+  .btn.primary:hover { background:var(--accent-dark); }
+  .btn.ghost { border:1px solid var(--line); background:#fff; }
+  .btns { display:flex; gap:12px; flex-wrap:wrap; }
+  .eyebrow { display:inline-block; color:var(--accent); background:var(--soft); font-weight:700; font-size:13px; padding:5px 13px; border-radius:99px; letter-spacing:.01em; }
+
+  .hero { background:linear-gradient(170deg,var(--soft) 0%,#fff 72%); padding:72px 0 80px; overflow:hidden; }
+  .hero .wrap { display:grid; grid-template-columns:1.05fr .95fr; gap:56px; align-items:center; }
+  .hero.noimg .wrap { grid-template-columns:1fr; max-width:860px; text-align:center; }
+  .hero.noimg .btns { justify-content:center; }
+  .hero h1 { font-size:clamp(32px,4.6vw,54px); line-height:1.22; letter-spacing:-.035em; margin:20px 0 18px; font-weight:800; }
+  .hero p { font-size:18px; color:var(--sub); margin-bottom:34px; }
+  .hero figure { position:relative; }
+  .hero figure img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:28px; box-shadow:0 30px 60px -28px rgba(20,26,34,.45); }
+  .hero figure::before { content:""; position:absolute; inset:auto -18px -18px auto; width:62%; height:62%; background:var(--accent); opacity:.12; border-radius:28px; z-index:-1; }
+
+  .points { margin-top:-34px; position:relative; z-index:2; }
+  .points .box { background:#fff; border:1px solid var(--line); border-radius:20px; display:grid; grid-template-columns:repeat(3,1fr); box-shadow:0 18px 40px -30px rgba(20,26,34,.35); }
+  .points .item { padding:28px 30px; border-left:1px solid var(--line); }
+  .points .item:first-child { border-left:0; }
+  .points b { display:block; font-size:18px; letter-spacing:-.02em; margin-bottom:6px; }
+  .points b::before { content:""; display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--accent); margin-right:9px; vertical-align:middle; }
+  .points span { color:var(--sub); font-size:15px; }
+
+  section { padding:96px 0; }
+  section.alt { background:var(--bg); }
+  .sec-head { margin-bottom:44px; max-width:680px; }
+  h2 { font-size:clamp(26px,3.2vw,36px); letter-spacing:-.03em; line-height:1.3; margin-top:14px; font-weight:800; }
+  .sec-head p { color:var(--sub); font-size:17px; margin-top:10px; }
+
+  .about { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+  .about.noimg { grid-template-columns:1fr; max-width:760px; }
+  .about p { font-size:17.5px; color:#333c48; margin-bottom:18px; }
+  .about img { width:100%; aspect-ratio:5/4; object-fit:cover; border-radius:24px; }
+  .about img.graphic { object-fit:contain; background:var(--soft); }
+
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:20px; overflow:hidden; display:flex; flex-direction:column; }
+  .card img { width:100%; aspect-ratio:16/10; object-fit:cover; }
+  .card img.graphic { object-fit:contain; background:var(--soft); }
+  .card .ph { aspect-ratio:16/10; background:linear-gradient(135deg,var(--soft),#fff); display:flex; align-items:center; justify-content:center; font-size:54px; font-weight:800; color:var(--accent); opacity:.55; letter-spacing:-.04em; }
+  .card .body { padding:26px 26px 28px; }
+  .card .num { color:var(--accent); font-weight:800; font-size:14px; letter-spacing:.04em; }
+  .card h3 { font-size:20px; letter-spacing:-.02em; margin:8px 0 8px; }
+  .card p { color:var(--sub); font-size:15.5px; }
+
+  .story { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; margin-bottom:72px; }
+  .story:last-child { margin-bottom:0; }
+  .story:nth-child(even) .pic { order:2; }
+  .story.noimg { grid-template-columns:1fr; max-width:760px; background:#fff; border:1px solid var(--line); border-radius:20px; padding:34px; }
+  .story .pic img { width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:24px; }
+  .story .pic img.graphic { object-fit:contain; background:#fff; border:1px solid var(--line); }
+  .story h3 { font-size:25px; letter-spacing:-.025em; line-height:1.35; margin-bottom:14px; }
+  .story p { color:#333c48; font-size:17px; }
+  .story .more { display:inline-block; margin-top:18px; color:var(--accent); font-weight:700; font-size:15px; }
+
+  .gallery { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+  .gallery img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:16px; }
+  .gallery a:first-child { grid-column:span 2; grid-row:span 2; }
+
+  .posts a { display:flex; justify-content:space-between; gap:20px; align-items:baseline; padding:20px 4px; border-bottom:1px solid var(--line); font-size:17.5px; font-weight:600; letter-spacing:-.01em; }
+  .posts a:first-child { border-top:1px solid var(--line); }
+  .posts a:hover { color:var(--accent); }
+  .posts a span { color:var(--sub); font-size:14px; font-weight:400; white-space:nowrap; }
+
+  .faq { max-width:820px; }
+  .faq details { background:#fff; border:1px solid var(--line); border-radius:16px; padding:22px 26px; margin-bottom:12px; }
+  .faq summary { font-weight:700; cursor:pointer; font-size:17.5px; list-style:none; display:flex; justify-content:space-between; gap:16px; }
+  .faq summary::-webkit-details-marker { display:none; }
+  .faq summary::after { content:"+"; color:var(--accent); font-size:22px; line-height:1; }
+  .faq details[open] summary::after { content:"−"; }
+  .faq details p { color:var(--sub); margin-top:12px; font-size:16px; }
+
+  .contact { background:var(--accent-dark); color:#fff; border-radius:28px; padding:56px; display:grid; grid-template-columns:1.1fr .9fr; gap:48px; align-items:center; }
+  .contact h2 { margin-top:0; }
+  .contact .lead { opacity:.82; margin:12px 0 30px; font-size:17px; }
+  .contact .btn.primary { background:#fff; color:var(--accent-dark); }
+  .contact .btn.ghost { background:transparent; color:#fff; border-color:rgba(255,255,255,.4); }
+  .info { display:grid; gap:14px; }
+  .info div { background:rgba(255,255,255,.09); border-radius:16px; padding:18px 22px; }
+  .info b { display:block; font-size:13px; opacity:.7; font-weight:500; margin-bottom:3px; }
+  .info span { font-size:17px; font-weight:600; }
+
+  footer { padding:44px 0 64px; color:var(--sub); font-size:13px; }
+  .callbar { display:none; }
+
+  @media (max-width:860px) {
+    nav a:not(.cta) { display:none; }
+    .hero { padding:48px 0 64px; } .hero .wrap { grid-template-columns:1fr; gap:36px; }
+    .hero figure img { aspect-ratio:4/3; border-radius:22px; }
+    .points .box { grid-template-columns:1fr; } .points .item { border-left:0; border-top:1px solid var(--line); padding:22px 24px; }
+    .points .item:first-child { border-top:0; }
+    section { padding:68px 0; }
+    .about, .story { grid-template-columns:1fr; gap:26px; } .story { margin-bottom:52px; }
+    .story:nth-child(even) .pic { order:0; }
+    .gallery { grid-template-columns:repeat(2,1fr); }
+    .contact { grid-template-columns:1fr; padding:36px 26px; gap:28px; border-radius:22px; }
+    .posts a { flex-direction:column; gap:4px; }
+    .callbar { display:flex; position:fixed; left:12px; right:12px; bottom:12px; gap:8px; z-index:30; }
+    .callbar a { flex:1; box-shadow:0 10px 24px -10px rgba(20,26,34,.5); }
+    footer { padding-bottom:110px; }
+  }
+
+  /* details polish: 전체 디자인은 그대로 두고 세부만 다듬은 부분 (make-interfaces-feel-better 기준) */
+  h1, h2, h3 { text-wrap:balance; }
+  .hero p, .card p, .story p, .points span, .faq p { text-wrap:pretty; }
+  .info span, a[href^="tel:"] { font-variant-numeric:tabular-nums; }
+  .info span { overflow-wrap:anywhere; }
+  .card img:not(.graphic), .story .pic img:not(.graphic), .about img:not(.graphic), .gallery img { outline:1px solid rgba(0,0,0,.08); outline-offset:-1px; }
+  .faq details { padding:0; }
+  .faq summary { padding:22px 26px; border-radius:16px; }
+  .faq details p { margin-top:0; padding:0 26px 24px; }
+  .info a { display:inline-block; padding:8px 0; margin:-8px 0; }
+  :focus-visible { outline:3px solid #4a6fc4; outline-offset:3px; }
+  .contact :focus-visible { outline-color:#fff; }
+  .menu { display:none; }
+  .btn, .cta { transition:background-color 150ms ease-out, border-color 150ms ease-out; }
+  .btn.primary:active, nav .cta:active { background:var(--accent-dark); }
+  .btn.ghost:active { background:var(--soft); }
+  .contact .btn.primary:active { background:#dfe4ec; }
+  .contact .btn.ghost:active { background:rgba(255,255,255,.12); }
+  @media (hover:hover) {
+    nav .cta:hover { background:var(--accent-dark); color:#fff; }
+    .btn.ghost:hover { background:var(--bg); border-color:#c3cad5; }
+    .contact .btn.primary:hover { background:#eef1f6; }
+    .contact .btn.ghost:hover { background:rgba(255,255,255,.08); border-color:rgba(255,255,255,.65); }
+    .faq summary:hover { color:var(--accent); }
+    .info a:hover { text-decoration:underline; text-underline-offset:4px; }
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    .btn, .cta { transition:background-color 150ms ease-out, border-color 150ms ease-out, scale 150ms ease-out; }
+    .btn:active, nav .cta:active { scale:.96; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  @media (min-width:861px) { .grid.by3 { grid-template-columns:repeat(3,1fr); } }
+  @media (max-width:860px) {
+    section[id] { scroll-margin-top:28px; }
+    nav { gap:8px; }
+    .logo { min-width:0; } .logo img { object-fit:contain; object-position:left center; }
+    .menu { display:block; position:relative; }
+    .menu summary { display:flex; align-items:center; min-height:44px; padding:0 14px; border:1px solid var(--line); border-radius:99px; color:var(--ink); font-weight:600; cursor:pointer; list-style:none; }
+    .menu summary::-webkit-details-marker { display:none; }
+    .menu[open] summary { background:var(--soft); }
+    .menu div { position:absolute; right:0; top:52px; width:200px; padding:8px; background:#fff; border:1px solid var(--line); border-radius:18px; box-shadow:0 18px 40px -20px rgba(20,26,34,.45); }
+    nav .menu div a:not(.cta) { display:block; padding:11px 14px; border-radius:10px; color:var(--ink); white-space:normal; }
+    nav .menu div a:active { background:var(--soft); }
+    .faq summary { padding:20px 22px; }
+    .faq details p { padding:0 22px 22px; }
+    .callbar { bottom:calc(12px + env(safe-area-inset-bottom)); }
+  }
+  @media (max-width:374px) { header .wrap { padding:0 16px; } nav .cta { padding:9px 13px; } }
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <a class="logo" href="#top"><img src="img/logo.png" alt="군산관세사무소"></a>
+  <nav>
+    <a href="#about">소개</a><a href="#services">업무 분야</a>
+    <a href="#stories">현장</a>
+    <a href="#gallery">갤러리</a>
+    <a href="#contact">오시는 길</a>
+    <a class="cta" href="tel:063-445-9700">전화 상담</a>
+    <details class="menu"><summary>메뉴</summary><div><a href="#about">소개</a><a href="#services">업무 분야</a><a href="#stories">현장</a><a href="#gallery">갤러리</a><a href="#faq">자주 묻는 질문</a><a href="#contact">오시는 길</a></div></details>
+  </nav>
+</div></header>
+
+<div id="top" class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">군산 · 관세사</span>
+    <h1>새만금·군산 보세통관의 버팀목</h1>
+    <p>세관에서 30년 근무한 고영신 관세사가 함께합니다. 종합보세사업장 신고부터 설비 수입통관, 해상 특송 신고까지 살펴 드립니다.</p>
+    <div class="btns">
+      <a class="btn primary" href="tel:063-445-9700">전화 상담 063-445-9700</a>
+      
+      <a class="btn ghost" href="https://map.naver.com/p/search/%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EA%B5%B0%EC%82%B0%EC%8B%9C%20%EC%A4%91%EC%95%99%EB%A1%9C%20149" target="_blank" rel="noopener">길찾기</a>
+    </div>
+  </div>
+  <figure><img src="img/09.jpg" alt="상담석의 고영신 관세사"></figure>
+</div></div>
+
+<div class="points"><div class="wrap"><div class="box">
+  <div class="item"><b>세관 근무 30년</b><span>세관 현장에서 화물과 심사 업무를 다룬 경험으로 업체의 상황을 살핍니다.</span></div><div class="item"><b>종합보세구역 실무</b><span>사업장 설치·운영 신고부터 설비 수입통관까지 이어서 챙깁니다.</span></div><div class="item"><b>문턱 낮은 상담</b><span>수출 초보기업과 FTA가 낯선 기업에는 무료로 컨설팅해 드립니다.</span></div>
+</div></div></div>
+
+<section id="about"><div class="wrap">
+  <div class="about">
+    <div>
+      <span class="eyebrow">소개</span>
+      <h2 style="margin-bottom:22px">군산관세사무소를 소개합니다</h2>
+      <p>군산관세사무소는 2024년 3월 문을 연 고영신 관세사의 사무소입니다. 고영신 관세사는 부산·광양·여수·군산세관 등에서 30년간 근무했고, 관세청 연수원 겸임교수로도 활동했습니다.</p><p>군산국가산업단지와 새만금의 종합보세구역 업체를 위해 신고 컨설팅과 통관을 진행합니다. 품목분류, FTA, 기업심사처럼 판단이 까다로운 일도 업체 사정에 맞춰 함께 풀어 갑니다.</p>
+    </div>
+    <div><img src="img/07.jpg" alt="사무소 건물 외관" loading="lazy"></div>
+  </div>
+</div></section>
+
+<section id="services" class="alt"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">업무 분야</span><h2>이런 통관 업무를 맡아 드립니다</h2></div>
+  <div class="grid">
+    
+    <div class="card">
+      
+      <div class="body"><div class="num">01</div><h3>종합보세구역 컨설팅</h3><p>종합보세사업장 설치·운영 신고를 업체 여건에 맞춰 준비합니다. 입주 업체의 설비 수입통관도 함께 진행합니다.</p></div>
+    </div>
+    
+    <div class="card">
+      
+      <div class="body"><div class="num">02</div><h3>보세공장·보세창고</h3><p>보세공장 특허와 보세창고 특허·운영을 컨설팅합니다. 자격 요건과 운영인 의무까지 짚어 드립니다.</p></div>
+    </div>
+    
+    <div class="card">
+      
+      <div class="body"><div class="num">03</div><h3>수출입통관·관세환급</h3><p>수출입신고와 LCL 화물 통관, 관세환급을 맡아 드립니다. 품목분류와 과세가격도 꼼꼼히 검토합니다.</p></div>
+    </div>
+    
+    <div class="card">
+      
+      <div class="body"><div class="num">04</div><h3>전자상거래 특송통관</h3><p>해외직구 특송화물의 수입신고를 대행합니다. 목록통관이 안 되는 물품의 신고도 안내합니다.</p></div>
+    </div>
+    
+    <div class="card">
+      
+      <div class="body"><div class="num">05</div><h3>FTA·기업심사·불복</h3><p>FTA 활용과 세관 기업심사 대응을 돕습니다. 과세에 이의가 있을 때는 관세 불복 업무도 진행합니다.</p></div>
+    </div>
+    
+  </div>
+</div></section>
+
+<section id="stories"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">현장</span><h2>군산의 통관 현장에서 일합니다</h2></div>
+  
+  <div class="story">
+    <div class="pic"><img src="img/19.jpg" alt="산업단지 전경" loading="lazy"></div>
+    <div>
+      <h3>새만금 종합보세구역</h3><p>2026년 8월 3·7·8공구가 추가되면서 새만금 국가산단의 종합보세구역은 14.1㎢로 넓어졌습니다. 다만 입주만으로는 관세 유보 같은 혜택을 받을 수 없습니다. 세관장에게 종합보세사업장 설치·운영 신고를 해야 합니다. 우리 회사에 필요한 제도인지부터 함께 따져 드립니다.</p>
+    </div>
+  </div>
+  
+  <div class="story">
+    <div class="pic"><img src="img/06.jpg" alt="해상 특송장 내부" loading="lazy"></div>
+    <div>
+      <h3>군산 해상 특송화물</h3><p>군산항에는 중국 석도에서 오는 직항 화물이 들어오고, 해상 특송장에서 통관이 이뤄집니다. 군산관세사무소는 특송업체의 위탁을 받아 수입신고를 대행합니다. 목록통관, 간이신고, 일반수입신고를 물품에 맞게 구분해 처리합니다.</p>
+    </div>
+  </div>
+  
+  <div class="story">
+    <div class="pic"><img src="img/03.jpg" alt="FTA 아카데미 강의" loading="lazy"></div>
+    <div>
+      <h3>설명하던 경험 그대로</h3><p>고영신 관세사는 세관 재직 시절 FTA 아카데미와 관세행정 설명회를 여러 차례 진행했습니다. 업체에 실제로 도움이 되는 설명을 고민해 온 시간입니다. 어려운 규정도 업무에 바로 쓸 수 있게 풀어 드립니다.</p>
+    </div>
+  </div>
+  
+</div></section>
+
+<section id="gallery" class="alt"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">갤러리</span><h2>사진으로 먼저 만나 보세요</h2></div>
+  <div class="gallery">
+    <a href="img/04.jpg" target="_blank"><img src="img/04.jpg" alt="관세행정 설명회" loading="lazy"></a><a href="img/05.jpg" target="_blank"><img src="img/05.jpg" alt="FTA 개요 강의" loading="lazy"></a><a href="img/10.jpg" target="_blank"><img src="img/10.jpg" alt="사무실 상담 테이블" loading="lazy"></a>
+  </div>
+</div></section>
+
+<section id="faq" class="alt"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">자주 묻는 질문</span><h2>궁금한 점을 먼저 정리했습니다</h2></div>
+  <div class="faq">
+    <details open><summary>종합보세구역에 입주하면 바로 세금 혜택을 받나요?</summary><p>아닙니다. 종합보세사업장 설치·운영 신고를 하고 요건을 갖춰야 합니다. 이후에는 화물 반출입 등을 세관 관리하에 처리해야 하므로, 수출입 규모를 보고 결정하시는 것이 좋습니다.</p></details><details><summary>FTA를 잘 모르는데 상담받을 수 있나요?</summary><p>네, 가능합니다. 수출 초보기업이나 FTA 업무가 낯선 기업에는 무료로 컨설팅해 드립니다.</p></details><details><summary>해외직구는 얼마까지 관세가 면제되나요?</summary><p>자가사용으로 인정되고 물품가격이 미화 150달러 이하면 관세가 면제됩니다. 발송국 내 세금·내륙운송료·보험료는 물품가격에 포함되고, 우리나라까지의 운임이 명확히 구분되면 제외됩니다. 주류처럼 별도 세금이 붙는 품목도 있습니다.</p></details><details><summary>건강기능식품을 직구할 때 주의할 점이 있나요?</summary><p>자가사용 인정기준인 6병 이내여도 목록통관이 안 되어 일반수입신고를 해야 합니다. 6병을 넘으면 요건확인 대상이 될 수 있으니 주문 전에 확인해 주세요.</p></details>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact">
+    <div>
+      <img class="brand" src="img/logo.png" alt="군산관세사무소">
+      <h2>오시는 길 · 문의</h2>
+      <p class="lead">전북특별자치도 군산시 중앙로 149 2층</p>
+      <div class="btns">
+        <a class="btn primary" href="tel:063-445-9700">전화 063-445-9700</a>
+        <a class="btn ghost" href="https://map.naver.com/p/search/%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EA%B5%B0%EC%82%B0%EC%8B%9C%20%EC%A4%91%EC%95%99%EB%A1%9C%20149" target="_blank" rel="noopener">네이버 지도에서 보기</a>
+      </div>
+    </div>
+    <div class="info">
+      <div><b>주소</b><span>전북특별자치도 군산시 중앙로 149 2층</span></div>
+      <div><b>전화</b><span><a href="tel:063-445-9700">063-445-9700</a></span></div>
+      <div><b>이메일</b><span><a href="mailto:gogo4237@naver.com">gogo4237@naver.com</a></span></div>
+
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><b>군산관세사무소</b> · 대표 관세사 고영신<br>전북특별자치도 군산시 중앙로 149 2층 · 전화 <a href="tel:063-445-9700">063-445-9700</a> · 이메일 <a href="mailto:gogo4237@naver.com">gogo4237@naver.com</a></div></footer>
+
+<div class="callbar">
+  <a class="btn primary" href="tel:063-445-9700">전화하기</a>
+  <a class="btn ghost" href="https://map.naver.com/p/search/%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EA%B5%B0%EC%82%B0%EC%8B%9C%20%EC%A4%91%EC%95%99%EB%A1%9C%20149">길찾기</a>
+</div>
+<script>
+  (function () {
+    var menu = document.querySelector(".menu");
+    document.addEventListener("click", function (e) { if (menu.open && (e.target.closest(".menu a") || !e.target.closest(".menu"))) menu.open = false; });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); } });
+  })();
+</script>
+</body>
+</html>
