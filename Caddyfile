@@ -14,5 +14,9 @@
 	@temp host *.up.railway.app
 	header @temp X-Robots-Tag "noindex, nofollow"
 
+	# www 를 붙여 들어오면 대표 주소로 이동 (Railway 와 DNS 에 www 를 추가했을 때)
+	@www host www.gunsan9700co.kr
+	redir @www https://gunsan9700co.kr{uri} 301
+
 	file_server
 }

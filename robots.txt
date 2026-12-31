@@ -1,2 +1,23 @@
+# 검색과 AI 로봇 모두 허용
 User-agent: *
 Allow: /
+
+# 네이버, 구글, 빙
+User-agent: Yeti
+User-agent: Googlebot
+User-agent: Bingbot
+Allow: /
+
+# AI 검색과 답변 (ChatGPT, Claude, Perplexity, Gemini)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://gunsan9700co.kr/sitemap.xml
